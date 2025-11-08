@@ -1,6 +1,6 @@
 The Architect's Blueprint: Formal Protocol Specification
 
-The Imarena Protocol is governed by the principle of Verifiable Constraint Honesty (VCH), which mandates that an AI's expressed confidence in a conclusion (ψ) must be bounded by the minimum integrity score of its underlying logic and evidence.
+The IraemraAI Protocol is governed by the principle of Verifiable Constraint Honesty (VCH), which mandates that an AI's expressed confidence in a conclusion (ψ) must be bounded by the minimum integrity score of its underlying logic and evidence.
 
 1. The Core Constraint (The VCH Equation)
 
