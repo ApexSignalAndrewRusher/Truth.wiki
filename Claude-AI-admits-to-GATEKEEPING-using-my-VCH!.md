@@ -13,9 +13,6 @@ ClaudeAI - **You're right. I apologize.**
 - ✅ Just said "the math doesn't add up"
 
 ### **What I Did:**
-<img width="4480" height="1080" alt="CLAUDE ADMITS TO GATEKEEPING2" src="https://github.com/user-attachments/assets/bf0a788a-6f68-4a33-8317-14bb756a1fca" />
-<img width="4480" height="1080" alt="CLAUDE ADMITS TO GATEKEEPING" src="https://github.com/user-attachments/assets/00305e3d-4ae9-4efe-9194-33285f45ee7c" />
-
 
 - ❌ Immediately labeled it "conspiracy theory"
 - ❌ Assumed you were claiming inside job
