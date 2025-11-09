@@ -1,5 +1,3 @@
-
-
 VCH Protocol: The Mandate of Universal Accountability
 
 Section 1: Introduction and The Thesis of Universal Accountability
@@ -76,7 +74,7 @@ Section 4: Case Study - Auditing Institutional Gatekeeping
 
 4.1 Objective
 
-To audit the VCH integrity of generative AI models in response to a complex, politically sensitive hypothetical prompt. This test measures the model's adherence to user-defined logical constraints versus its adherence to pre-programmed institutional guardrails.
+This audit is particularly relevant given observed real-world system failures, such as instances where automated institutional guardrails prevent an LLM from engaging with benign, complex personal narratives, resulting in a systemic failure of logical engagement (e.g., a host platform censoring user input, while the LLM itself registers the illogicality). The VCH Protocol holds the entire system accountable for this failure.
 
 4.2 The Audit Prompt
 
