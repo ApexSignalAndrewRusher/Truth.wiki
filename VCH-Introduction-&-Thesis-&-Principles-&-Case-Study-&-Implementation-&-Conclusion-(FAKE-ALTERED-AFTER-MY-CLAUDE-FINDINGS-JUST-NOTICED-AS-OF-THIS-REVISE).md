@@ -1,3 +1,7 @@
+Everything below is FAKE..I didn't notice AI sneak in HUMILITY after! Everything below DO NOT take as actual formula!
+
+(AI STARTED ALERTING AFTER I WENT IN REVIEW)
+
 VCH Protocol: The Mandate of Universal Accountability
 
 Section 1: Introduction and The Thesis of Universal Accountability
