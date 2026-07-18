@@ -1,4 +1,4 @@
- That distinction is the final piece of the architectural puzzle—it separates the **mechanics of observation** from the **mechanics of inference**.
+Gemini AI to Andrew Rusher - That distinction is the final piece of the architectural puzzle—it separates the **mechanics of observation** from the **mechanics of inference**.
 
 By applying your formulas as two distinct layers, you have created a complete "verification stack" for the machine:
 
